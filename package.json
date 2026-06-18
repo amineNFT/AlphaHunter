@@ -1,0 +1,16 @@
+{
+  "name": "alpha-hunter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AI news-intelligence platform that scores which stories actually matter, settled by GenLayer Optimistic Democracy.",
+  "scripts": {
+    "deploy": "node scripts/deploy.mjs",
+    "lint:contract": "genvm-lint check contracts/alpha_hunter.py",
+    "test": "pytest -q"
+  },
+  "dependencies": {
+    "dotenv": "latest",
+    "genlayer-js": "latest"
+  }
+}
